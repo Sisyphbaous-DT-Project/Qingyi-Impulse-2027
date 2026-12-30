@@ -1,8 +1,8 @@
-# Qingyi-Impulse-2027
+# Qingyi-Impulse-2027 — QOSP（Qingyi Open Source Project / 开源清漪计划）
 
-**Qingyi-Impulse-2027** 在 Qwen3 聊天主干上加入 128 维事件记忆、按对象回写和四层循环。配套的离线规划器可以沿着来源记录复查旧结论。项目属于[开源清漪计划 · QOSP](https://github.com/Sisyphbaous-DT-Project/open-qingyi)。
+**Qingyi-Impulse-2027** 在 Qwen3 聊天主干上加入 128 维事件记忆、按对象回写和四层循环。配套的离线规划器可以沿着来源记录复查旧结论。
 
-[English](README.en.md) · [完整模型](https://huggingface.co/shiershuihesaixiliya/Qingyi-Impulse-2027) · [架构对比图](docs/figures/architecture.png) · [实验记录](docs/RESULTS.md) · [复现说明](docs/REPRODUCE.md)
+[English](README.en.md) · [完整模型](https://huggingface.co/shiershuihesaixiliya/Qingyi-Impulse-2027) · [架构对比图](docs/figures/architecture.png) · [实验记录](docs/RESULTS.md) · [复现说明](docs/REPRODUCE.md) · [QOSP](https://github.com/Sisyphbaous-DT-Project/open-qingyi)
 
 [![Qingyi-Impulse-2027，768 个正例按改判与数值变化分组](docs/figures/overview.png)](docs/index.html)
 

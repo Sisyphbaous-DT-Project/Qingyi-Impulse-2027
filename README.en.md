@@ -1,8 +1,8 @@
-# Qingyi-Impulse-2027
+# Qingyi-Impulse-2027 — QOSP (Qingyi Open Source Project)
 
 [中文](README.md) · [Architecture diagram](docs/figures/architecture.en.png) · [Full checkpoint](https://huggingface.co/shiershuihesaixiliya/Qingyi-Impulse-2027) · [QOSP](https://github.com/Sisyphbaous-DT-Project/open-qingyi)
 
-Qingyi-Impulse-2027 adds a 128-dimensional event memory and a shared four-layer loop to the Qwen3 chat model. A separate offline planner revisits earlier estimates, checks their sources and simulates when to share a finding.
+Developed as part of QOSP, Qingyi-Impulse-2027 adds a 128-dimensional event memory and a shared four-layer loop to the Qwen3 chat model. A separate offline planner revisits earlier estimates, checks their sources and simulates when to share a finding.
 
 ![The 768 supported hypotheses, grouped by revision outcome](docs/figures/overview.png)
 
