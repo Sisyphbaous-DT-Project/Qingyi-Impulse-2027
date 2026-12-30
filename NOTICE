@@ -1,0 +1,21 @@
+Qingyi-Impulse-2027
+Qingyi Open Source Project (QOSP)
+
+This distribution includes material derived from Qwen/Qwen3-0.6B by the Qwen team.
+Upstream: https://huggingface.co/Qwen/Qwen3-0.6B
+Revision: c1899de289a04d12100db370d81485cdf75e47ca
+The upstream license is Apache License 2.0. A copy accompanies this distribution.
+
+The model distribution includes the original BF16 language tensors, stored with
+the tied output embedding represented once, and the original tokenizer vocabulary.
+Changes by QOSP include inference extensions, event-memory and writeback weights,
+selective reading buffers, decision logic, a new model configuration, generation
+defaults and a tokenizer context limit aligned with the checkpoint. The original
+Qwen3 language model weights have not been fine-tuned for this release.
+
+The offline dashboard embeds subsets of Poppins and Noto Sans SC under the SIL Open
+Font License 1.1. See docs/fonts/ for their separate licenses and copyright notices.
+
+The code-only distribution contains the inference implementation and synthetic
+replay material. Transformers and PyTorch are runtime dependencies under their
+respective licenses. QOSP is independent of the upstream model authors.

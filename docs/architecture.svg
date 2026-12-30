@@ -1,0 +1,237 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 800" width="1120" height="800" role="img" aria-labelledby="qiCNtitle qiCNdesc" class="architect" stroke-linecap="round" stroke-linejoin="round" font-family="Poppins, Noto Sans SC, Segoe UI, PingFang SC, Microsoft YaHei, Arial, sans-serif">
+<title id="qiCNtitle">原版 Qwen3 与 Qingyi-Impulse-2027 架构对比</title>
+<desc id="qiCNdesc">同为 28 层。清漪可在输入嵌入处回写一次记忆，也可复用第 15 至 18 层。离线规划器独立运行。</desc>
+<defs>
+<marker id="qiCNink" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" refX="10.8" refY="6.5" orient="auto"><path d="M2 1.5Q5 5.6 11 6.5Q5 7.7 2 11.5" stroke="#777167" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="qiCNember" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" refX="10.8" refY="6.5" orient="auto"><path d="M2 1.5Q5 5.6 11 6.5Q5 7.7 2 11.5" stroke="#c15c3a" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<path d="M0 0H1120V800H0Z" fill="#faf9f5" stroke="none"/>
+<path d="M44 9 C116.76 4.2 219.66 11.8 313 9 Q351 8 349 45 C344.3 277.2 351.9 425.26 349 644 Q350 682 313 680 C219.66 675.3 130.48 684.8 44 680 Q7 681 8 644 C12.7 431.99 5.1 331.03999999999996 8 45 Q7 8 44 9Z" fill="#f0eee7" stroke="#e6e1d6" stroke-width="1.3"/>
+<path d="M402 9 C604.36 4.2 828.76 11.8 1076 9 Q1114 8 1112 45 C1107.3 277.2 1114.9 425.26 1112 644 Q1113 682 1076 680 C828.76 675.3 634.28 684.8 402 680 Q365 681 366 644 C370.7 431.99 363.1 331.03999999999996 366 45 Q365 8 402 9Z" fill="#ffffff" stroke="#e7e2d9" stroke-width="1.4"/>
+<path d="M735 44C747 107 722 177 735 249S726 369 736 441S725 578 737 641" fill="none" stroke="#ddd7cb" stroke-width="1.5"/>
+<text x="178" y="52" font-size="24" fill="#272622" font-weight="600" text-anchor="middle">Qwen3-0.6B</text>
+<text x="178" y="79" font-size="15" fill="#635f58" font-weight="400" text-anchor="middle">28 层  ·  596,049,920 参数</text>
+<g transform="translate(87 123)">
+<circle cx="-12" cy="-8" r="2.9" fill="#b7b0a5"/>
+<circle cx="-12" cy="0" r="2.2" fill="#635f58"/>
+<circle cx="-12" cy="8" r="2.2" fill="#635f58"/>
+<circle cx="-4" cy="-8" r="2.2" fill="#635f58"/>
+<circle cx="-4" cy="0" r="2.9" fill="#b7b0a5"/>
+<circle cx="-4" cy="8" r="2.2" fill="#635f58"/>
+<circle cx="4" cy="-8" r="2.2" fill="#635f58"/>
+<circle cx="4" cy="0" r="2.2" fill="#635f58"/>
+<circle cx="4" cy="8" r="2.9" fill="#b7b0a5"/>
+<circle cx="12" cy="-8" r="2.9" fill="#635f58"/>
+<circle cx="12" cy="0" r="2.2" fill="#635f58"/>
+<circle cx="12" cy="8" r="2.2" fill="#635f58"/>
+</g>
+<text x="195" y="129" font-size="18" fill="#272622" font-weight="500" text-anchor="middle">输入词嵌入</text>
+<path d="M178 144 C173 171 183 202 178 226" fill="none" stroke="#777167" stroke-width="2.05" marker-end="url(#qiCNink)"/>
+<path d="M83.95 243 C141.55 240.56 210.55 243.44 281.95 243 Q298.95 242 296.95 258 C295.78999999999996 262.4 298.67 273.62 296.95 277 Q297.95 294 281.95 292 C210.55 290.84 150.75 294.44 83.95 292 Q67.95 293 68.95 277 C70.11 274.13 67.23 266.48 68.95 258 Q67.95 242 83.95 243Z" fill="#f7f5f0" stroke="#c0b9ab" stroke-width="1.45"/>
+<path d="M81.2 238 C138.8 235.56 207.8 238.44 279.2 238 Q296.2 237 294.2 253 C293.03999999999996 257.4 295.92 268.62 294.2 272 Q295.2 289 279.2 287 C207.8 285.84 148.0 289.44 81.2 287 Q65.2 288 66.2 272 C67.36 269.13 64.48 261.48 66.2 253 Q65.2 237 81.2 238Z" fill="#ece9e1" stroke="#c0b9ab" stroke-width="1.45"/>
+<path d="M79.0 234 C136.60000000000002 231.56 205.6 234.44 277.0 234 Q294.0 233 292.0 249 C290.84 253.4 293.72 264.62 292.0 268 Q293.0 285 277.0 283 C205.6 281.84 145.8 285.44 79.0 283 Q63.0 284 64.0 268 C65.16 265.13 62.28 257.48 64.0 249 Q63.0 233 79.0 234Z" fill="#ffffff" stroke="#c0b9ab" stroke-width="1.45"/>
+<text x="178" y="265" font-size="19" fill="#272622" font-weight="600" text-anchor="middle">第 1–14 层</text>
+<path d="M178 300 C173 308 183 318 178 325" fill="none" stroke="#777167" stroke-width="2.05" marker-end="url(#qiCNink)"/>
+<path d="M83.95 342 C141.55 339.56 210.55 342.44 281.95 342 Q298.95 341 296.95 357 C295.78999999999996 361.4 298.67 372.62 296.95 376 Q297.95 393 281.95 391 C210.55 389.84 150.75 393.44 83.95 391 Q67.95 392 68.95 376 C70.11 373.13 67.23 365.48 68.95 357 Q67.95 341 83.95 342Z" fill="#f7f5f0" stroke="#c0b9ab" stroke-width="1.45"/>
+<path d="M81.2 337 C138.8 334.56 207.8 337.44 279.2 337 Q296.2 336 294.2 352 C293.03999999999996 356.4 295.92 367.62 294.2 371 Q295.2 388 279.2 386 C207.8 384.84 148.0 388.44 81.2 386 Q65.2 387 66.2 371 C67.36 368.13 64.48 360.48 66.2 352 Q65.2 336 81.2 337Z" fill="#ece9e1" stroke="#c0b9ab" stroke-width="1.45"/>
+<path d="M79.0 333 C136.60000000000002 330.56 205.6 333.44 277.0 333 Q294.0 332 292.0 348 C290.84 352.4 293.72 363.62 292.0 367 Q293.0 384 277.0 382 C205.6 380.84 145.8 384.44 79.0 382 Q63.0 383 64.0 367 C65.16 364.13 62.28 356.48 64.0 348 Q63.0 332 79.0 333Z" fill="#ffffff" stroke="#c0b9ab" stroke-width="1.45"/>
+<text x="178" y="364" font-size="19" fill="#272622" font-weight="600" text-anchor="middle">第 15–18 层  × 1</text>
+<path d="M178 399 C173 407 183 417 178 424" fill="none" stroke="#777167" stroke-width="2.05" marker-end="url(#qiCNink)"/>
+<path d="M83.95 441 C141.55 438.56 210.55 441.44 281.95 441 Q298.95 440 296.95 456 C295.78999999999996 460.4 298.67 471.62 296.95 475 Q297.95 492 281.95 490 C210.55 488.84 150.75 492.44 83.95 490 Q67.95 491 68.95 475 C70.11 472.13 67.23 464.48 68.95 456 Q67.95 440 83.95 441Z" fill="#f7f5f0" stroke="#c0b9ab" stroke-width="1.45"/>
+<path d="M81.2 436 C138.8 433.56 207.8 436.44 279.2 436 Q296.2 435 294.2 451 C293.03999999999996 455.4 295.92 466.62 294.2 470 Q295.2 487 279.2 485 C207.8 483.84 148.0 487.44 81.2 485 Q65.2 486 66.2 470 C67.36 467.13 64.48 459.48 66.2 451 Q65.2 435 81.2 436Z" fill="#ece9e1" stroke="#c0b9ab" stroke-width="1.45"/>
+<path d="M79.0 432 C136.60000000000002 429.56 205.6 432.44 277.0 432 Q294.0 431 292.0 447 C290.84 451.4 293.72 462.62 292.0 466 Q293.0 483 277.0 481 C205.6 479.84 145.8 483.44 79.0 481 Q63.0 482 64.0 466 C65.16 463.13 62.28 455.48 64.0 447 Q63.0 431 79.0 432Z" fill="#ffffff" stroke="#c0b9ab" stroke-width="1.45"/>
+<text x="178" y="463" font-size="19" fill="#272622" font-weight="600" text-anchor="middle">第 19–28 层</text>
+<path d="M178 498 C173 506 183 514 178 521" fill="none" stroke="#777167" stroke-width="2.05" marker-end="url(#qiCNink)"/>
+<g transform="translate(75 548)">
+<path d="M-12 3.0q2 -3.0 0 -6" fill="none" stroke="#635f58" stroke-width="3.6"/>
+<path d="M-6 7.5q-2 -7.5 0 -15" fill="none" stroke="#635f58" stroke-width="3.6"/>
+<path d="M0 13.5q2 -13.5 0 -27" fill="none" stroke="#635f58" stroke-width="3.6"/>
+<path d="M6 6.0q-2 -6.0 0 -12" fill="none" stroke="#635f58" stroke-width="3.6"/>
+<path d="M12 3.5q2 -3.5 0 -7" fill="none" stroke="#635f58" stroke-width="3.6"/>
+</g>
+<text x="196" y="550" font-size="17" fill="#272622" font-weight="500" text-anchor="middle">RMSNorm + LM Head</text>
+<text x="196" y="576" font-size="15" fill="#635f58" font-weight="400" text-anchor="middle">预测下一个 token</text>
+<path d="M57 597 C79.4 591 96.3 604 117.5 596 C139.9 590 156.8 603 178.0 597 C200.4 589 217.3 604 238.5 598 C260.9 591 277.8 603 299.0 596" fill="none" stroke="#cfc8bd" stroke-width="1.65"/>
+<text x="178" y="639" font-size="22" fill="#272622" font-weight="600" text-anchor="middle">28 次层计算</text>
+<text x="178" y="663" font-size="14.5" fill="#635f58" font-weight="400" text-anchor="middle">每个 token · 每层一次</text>
+<text x="538" y="52" font-size="24" fill="#a24024" font-weight="600" text-anchor="middle">Qingyi-Impulse-2027</text>
+<text x="538" y="79" font-size="15" fill="#635f58" font-weight="400" text-anchor="middle">28 层  ·  596,412,162 参数</text>
+<g transform="translate(447 123)">
+<circle cx="-12" cy="-8" r="2.9" fill="#b7b0a5"/>
+<circle cx="-12" cy="0" r="2.2" fill="#635f58"/>
+<circle cx="-12" cy="8" r="2.2" fill="#635f58"/>
+<circle cx="-4" cy="-8" r="2.2" fill="#635f58"/>
+<circle cx="-4" cy="0" r="2.9" fill="#b7b0a5"/>
+<circle cx="-4" cy="8" r="2.2" fill="#635f58"/>
+<circle cx="4" cy="-8" r="2.2" fill="#635f58"/>
+<circle cx="4" cy="0" r="2.2" fill="#635f58"/>
+<circle cx="4" cy="8" r="2.9" fill="#b7b0a5"/>
+<circle cx="12" cy="-8" r="2.9" fill="#635f58"/>
+<circle cx="12" cy="0" r="2.2" fill="#635f58"/>
+<circle cx="12" cy="8" r="2.2" fill="#635f58"/>
+</g>
+<text x="555" y="129" font-size="18" fill="#272622" font-weight="500" text-anchor="middle">输入词嵌入</text>
+<g data-path="memory" data-on="1">
+<path d="M538 144 C533 149 543 155 538 159" fill="none" stroke="#c15c3a" stroke-width="2.05" marker-end="url(#qiCNember)"/>
+<path d="M461 167 C502.72 164.8 561.52 167.2 615 167 Q637 166 635 187 C634.2 183.2 636.6 192.66 635 188 Q636 210 615 208 C561.52 207.2 510.56 210.2 461 208 Q440 209 441 188 C441.8 193.09 439.4 186.64 441 187 Q440 166 461 167Z" fill="#f8e1d5" stroke="#e3a790" stroke-width="1.45"/>
+<circle cx="465" cy="187" r="13" fill="#c15c3a"/>
+<path d="M459 187q6-2 12 0M465 181q2 6 0 12" fill="none" stroke="#ffffff" stroke-width="2.3"/>
+<text x="552" y="193" font-size="17" fill="#a24024" font-weight="600" text-anchor="middle">锚点回写  × 1</text>
+<path d="M538 214 C533 218 543 223 538 226" fill="none" stroke="#c15c3a" stroke-width="2.05" marker-end="url(#qiCNember)"/>
+</g>
+<g data-path="memory" data-on="0" style="display:none">
+<path d="M538 144 C533 171 543 202 538 226" fill="none" stroke="#777167" stroke-width="2.05" marker-end="url(#qiCNink)"/>
+</g>
+<path d="M443.95 243 C501.55 240.56 570.55 243.44 641.95 243 Q658.95 242 656.95 258 C655.7900000000001 262.4 658.6700000000001 273.62 656.95 277 Q657.95 294 641.95 292 C570.55 290.84 510.75 294.44 443.95 292 Q427.95 293 428.95 277 C430.11 274.13 427.22999999999996 266.48 428.95 258 Q427.95 242 443.95 243Z" fill="#f7f5f0" stroke="#c0b9ab" stroke-width="1.45"/>
+<path d="M441.2 238 C498.8 235.56 567.8 238.44 639.2 238 Q656.2 237 654.2 253 C653.0400000000001 257.4 655.9200000000001 268.62 654.2 272 Q655.2 289 639.2 287 C567.8 285.84 508.0 289.44 441.2 287 Q425.2 288 426.2 272 C427.36 269.13 424.47999999999996 261.48 426.2 253 Q425.2 237 441.2 238Z" fill="#ece9e1" stroke="#c0b9ab" stroke-width="1.45"/>
+<path d="M439.0 234 C496.6 231.56 565.6 234.44 637.0 234 Q654.0 233 652.0 249 C650.84 253.4 653.72 264.62 652.0 268 Q653.0 285 637.0 283 C565.6 281.84 505.8 285.44 439.0 283 Q423.0 284 424.0 268 C425.16 265.13 422.28 257.48 424.0 249 Q423.0 233 439.0 234Z" fill="#ffffff" stroke="#c0b9ab" stroke-width="1.45"/>
+<text x="538" y="265" font-size="19" fill="#272622" font-weight="600" text-anchor="middle">第 1–14 层</text>
+<path d="M538 300 C533 308 543 318 538 325" fill="none" stroke="#777167" stroke-width="2.05" marker-end="url(#qiCNink)"/>
+<g data-path="repeat" data-on="1">
+<path d="M443.95 342 C501.55 339.56 570.55 342.44 641.95 342 Q658.95 341 656.95 357 C655.7900000000001 361.4 658.6700000000001 372.62 656.95 376 Q657.95 393 641.95 391 C570.55 389.84 510.75 393.44 443.95 391 Q427.95 392 428.95 376 C430.11 373.13 427.22999999999996 365.48 428.95 357 Q427.95 341 443.95 342Z" fill="#f8dbc9" stroke="#c15c3a" stroke-width="1.45"/>
+<path d="M441.2 337 C498.8 334.56 567.8 337.44 639.2 337 Q656.2 336 654.2 352 C653.0400000000001 356.4 655.9200000000001 367.62 654.2 371 Q655.2 388 639.2 386 C567.8 384.84 508.0 388.44 441.2 386 Q425.2 387 426.2 371 C427.36 368.13 424.47999999999996 360.48 426.2 352 Q425.2 336 441.2 337Z" fill="#f3b39b" stroke="#c15c3a" stroke-width="1.45"/>
+<path d="M439.0 333 C496.6 330.56 565.6 333.44 637.0 333 Q654.0 332 652.0 348 C650.84 352.4 653.72 363.62 652.0 367 Q653.0 384 637.0 382 C565.6 380.84 505.8 384.44 439.0 382 Q423.0 383 424.0 367 C425.16 364.13 422.28 356.48 424.0 348 Q423.0 332 439.0 333Z" fill="#bf5534" stroke="#c15c3a" stroke-width="1.45"/>
+<text x="538" y="364" font-size="19" fill="#ffffff" font-weight="600" text-anchor="middle">第 15–18 层  × 2</text>
+<path d="M663 375C744 410 717 287 666 337" fill="none" stroke="#c15c3a" stroke-width="3.6" marker-end="url(#qiCNember)"/>
+<path d="M701 310q6-9 4-16M710 317q11-9 15-7" fill="none" stroke="#d97757" stroke-width="2.5"/>
+</g>
+<g data-path="repeat" data-on="0" style="display:none">
+<path d="M443.95 342 C501.55 339.56 570.55 342.44 641.95 342 Q658.95 341 656.95 357 C655.7900000000001 361.4 658.6700000000001 372.62 656.95 376 Q657.95 393 641.95 391 C570.55 389.84 510.75 393.44 443.95 391 Q427.95 392 428.95 376 C430.11 373.13 427.22999999999996 365.48 428.95 357 Q427.95 341 443.95 342Z" fill="#f7f5f0" stroke="#c0b9ab" stroke-width="1.45"/>
+<path d="M441.2 337 C498.8 334.56 567.8 337.44 639.2 337 Q656.2 336 654.2 352 C653.0400000000001 356.4 655.9200000000001 367.62 654.2 371 Q655.2 388 639.2 386 C567.8 384.84 508.0 388.44 441.2 386 Q425.2 387 426.2 371 C427.36 368.13 424.47999999999996 360.48 426.2 352 Q425.2 336 441.2 337Z" fill="#ece9e1" stroke="#c0b9ab" stroke-width="1.45"/>
+<path d="M439.0 333 C496.6 330.56 565.6 333.44 637.0 333 Q654.0 332 652.0 348 C650.84 352.4 653.72 363.62 652.0 367 Q653.0 384 637.0 382 C565.6 380.84 505.8 384.44 439.0 382 Q423.0 383 424.0 367 C425.16 364.13 422.28 356.48 424.0 348 Q423.0 332 439.0 333Z" fill="#ffffff" stroke="#c0b9ab" stroke-width="1.45"/>
+<text x="538" y="364" font-size="19" fill="#272622" font-weight="600" text-anchor="middle">第 15–18 层  × 1</text>
+</g>
+<path d="M538 399 C533 407 543 417 538 424" fill="none" stroke="#777167" stroke-width="2.05" marker-end="url(#qiCNink)"/>
+<path d="M443.95 441 C501.55 438.56 570.55 441.44 641.95 441 Q658.95 440 656.95 456 C655.7900000000001 460.4 658.6700000000001 471.62 656.95 475 Q657.95 492 641.95 490 C570.55 488.84 510.75 492.44 443.95 490 Q427.95 491 428.95 475 C430.11 472.13 427.22999999999996 464.48 428.95 456 Q427.95 440 443.95 441Z" fill="#f7f5f0" stroke="#c0b9ab" stroke-width="1.45"/>
+<path d="M441.2 436 C498.8 433.56 567.8 436.44 639.2 436 Q656.2 435 654.2 451 C653.0400000000001 455.4 655.9200000000001 466.62 654.2 470 Q655.2 487 639.2 485 C567.8 483.84 508.0 487.44 441.2 485 Q425.2 486 426.2 470 C427.36 467.13 424.47999999999996 459.48 426.2 451 Q425.2 435 441.2 436Z" fill="#ece9e1" stroke="#c0b9ab" stroke-width="1.45"/>
+<path d="M439.0 432 C496.6 429.56 565.6 432.44 637.0 432 Q654.0 431 652.0 447 C650.84 451.4 653.72 462.62 652.0 466 Q653.0 483 637.0 481 C565.6 479.84 505.8 483.44 439.0 481 Q423.0 482 424.0 466 C425.16 463.13 422.28 455.48 424.0 447 Q423.0 431 439.0 432Z" fill="#ffffff" stroke="#c0b9ab" stroke-width="1.45"/>
+<text x="538" y="463" font-size="19" fill="#272622" font-weight="600" text-anchor="middle">第 19–28 层</text>
+<path d="M538 498 C533 506 543 514 538 521" fill="none" stroke="#777167" stroke-width="2.05" marker-end="url(#qiCNink)"/>
+<g transform="translate(435 548)">
+<path d="M-12 3.0q2 -3.0 0 -6" fill="none" stroke="#635f58" stroke-width="3.6"/>
+<path d="M-6 7.5q-2 -7.5 0 -15" fill="none" stroke="#635f58" stroke-width="3.6"/>
+<path d="M0 13.5q2 -13.5 0 -27" fill="none" stroke="#635f58" stroke-width="3.6"/>
+<path d="M6 6.0q-2 -6.0 0 -12" fill="none" stroke="#635f58" stroke-width="3.6"/>
+<path d="M12 3.5q2 -3.5 0 -7" fill="none" stroke="#635f58" stroke-width="3.6"/>
+</g>
+<text x="556" y="550" font-size="17" fill="#272622" font-weight="500" text-anchor="middle">RMSNorm + LM Head</text>
+<text x="556" y="576" font-size="15" fill="#635f58" font-weight="400" text-anchor="middle">预测下一个 token</text>
+<path d="M417 597 C439.4 591 456.3 604 477.5 596 C499.9 590 516.8 603 538.0 597 C560.4 589 577.3 604 598.5 598 C620.9 591 637.8 603 659.0 596" fill="none" stroke="#cfc8bd" stroke-width="1.65"/>
+<g data-path="repeat" data-on="1">
+<text x="538" y="639" font-size="22" fill="#a24024" font-weight="600" text-anchor="middle">32 次层计算</text>
+<text x="538" y="663" font-size="14.5" fill="#635f58" font-weight="400" text-anchor="middle">每个 token · 共享原有权重</text>
+</g>
+<g data-path="repeat" data-on="0" style="display:none">
+<text x="538" y="639" font-size="22" fill="#272622" font-weight="600" text-anchor="middle">28 次层计算</text>
+<text x="538" y="663" font-size="14.5" fill="#635f58" font-weight="400" text-anchor="middle">每个 token · 每层一次</text>
+</g>
+<g data-path="memory" data-on="1">
+<g transform="translate(782 54)">
+<path d="M-2-16C-23-14-24 12-5 16S21 8 16-6Q11-19-5-15" fill="none" stroke="#c15c3a" stroke-width="2"/>
+<text x="0" y="5" font-size="15" fill="#a24024" font-weight="600" text-anchor="middle">1</text>
+</g>
+<text x="812" y="61" font-size="21" fill="#a24024" font-weight="600" text-anchor="start">按查询回写记忆</text>
+<g transform="translate(804 121)">
+<g transform="translate(-6 -3) rotate(-10)">
+<path d="M-9 -18 C-5.4 -20.2 3.6000000000000014 -17.8 9 -18 Q16 -19 14 -13 C13.2 -3.799999999999999 15.6 4.559999999999999 14 13 Q15 20 9 18 C3.6000000000000014 17.2 -4.200000000000001 20.2 -9 18 Q-15 19 -14 13 C-13.2 4.940000000000001 -15.6 -0.7600000000000016 -14 -13 Q-15 -19 -9 -18Z" fill="#f8e1d5" stroke="#c15c3a" stroke-width="1.65"/>
+</g>
+<g transform="translate(4 3) rotate(7)">
+<path d="M-9 -18 C-5.4 -20.2 3.6000000000000014 -17.8 9 -18 Q16 -19 14 -13 C13.2 -3.799999999999999 15.6 4.559999999999999 14 13 Q15 20 9 18 C3.6000000000000014 17.2 -4.200000000000001 20.2 -9 18 Q-15 19 -14 13 C-13.2 4.940000000000001 -15.6 -0.7600000000000016 -14 -13 Q-15 -19 -9 -18Z" fill="#ffffff" stroke="#c15c3a" stroke-width="1.65"/>
+<path d="M-8-8 Q0-10 8-8M-8-1Q-4 1 4-1M-8 7 Q-2 5 7 7" fill="none" stroke="#c15c3a" stroke-width="1.8"/>
+</g>
+</g>
+<text x="804" y="170" font-size="15.5" fill="#272622" font-weight="500" text-anchor="middle">历史事件</text>
+<g transform="translate(923 121)">
+<circle cx="0" cy="0" r="23" fill="#f8e1d5"/>
+<path d="M-13 4C-20-15 8-24 15-7C21 11 3 20-4 7C-10-6 13-10 8 8Q3 22-11 13" fill="none" stroke="#c15c3a" stroke-width="2.4" marker-end="url(#qiCNember)"/>
+</g>
+<text x="923" y="170" font-size="15.5" fill="#272622" font-weight="500" text-anchor="middle">128 维 GRU</text>
+<g transform="translate(1041 121)">
+<path d="M-16 -15 C-15.96 -16.7 -9.36 -15.3 -8 -15 Q0 -16 -2 -9 C-2.05 -3.1999999999999993 -0.65 3.84 -2 9 Q-1 17 -8 15 C-9.36 14.95 -15.08 16.7 -16 15 Q-23 16 -22 9 C-21.95 4.16 -23.35 -0.6400000000000006 -22 -9 Q-23 -16 -16 -15Z" fill="#ece9e0" stroke="#a59e90" stroke-width="1.5"/>
+<path d="M8 -16 C8.36 -17.7 15.26 -16.3 17 -16 Q25 -17 23 -10 C22.95 -3.3999999999999986 24.35 4.079999999999998 23 10 Q24 18 17 16 C15.26 15.95 9.28 17.7 8 16 Q1 17 2 10 C2.05 4.420000000000002 0.65 -0.6799999999999997 2 -10 Q1 -17 8 -16Z" fill="#f8e1d5" stroke="#c15c3a" stroke-width="1.9"/>
+<circle cx="12" cy="0" r="5" fill="#c15c3a"/>
+<path d="M19-23q3 -9 6 -10M25-20q5-5 9-5" fill="none" stroke="#c15c3a" stroke-width="2.1"/>
+</g>
+<text x="1041" y="170" font-size="15.5" fill="#272622" font-weight="500" text-anchor="middle">双槽读取</text>
+<path d="M836 118Q855 112 887 121" fill="none" stroke="#c15c3a" stroke-width="2" marker-end="url(#qiCNember)"/>
+<path d="M956 119Q978 126 1005 118" fill="none" stroke="#c15c3a" stroke-width="2" marker-end="url(#qiCNember)"/>
+<path d="M1076 125C1100 133 1091 183 1054 187C974 199 897 175 816 188C762 196 699 178 646 188" fill="none" stroke="#c15c3a" stroke-width="2.35" marker-end="url(#qiCNember)"/>
+<text x="924" y="221" font-size="16" fill="#635f58" font-weight="400" text-anchor="middle">投回 1,024 维，只在预填时写一次</text>
+<text x="924" y="245" font-size="16" fill="#635f58" font-weight="400" text-anchor="middle">只改变提示里的一个位置</text>
+</g>
+<g data-path="memory" data-on="0" style="display:none">
+<g transform="translate(782 54)">
+<path d="M-2-16C-23-14-24 12-5 16S21 8 16-6Q11-19-5-15" fill="none" stroke="#c15c3a" stroke-width="2"/>
+<text x="0" y="5" font-size="15" fill="#a24024" font-weight="600" text-anchor="middle">1</text>
+</g>
+<text x="812" y="61" font-size="20" fill="#635f58" font-weight="600" text-anchor="start">已关闭记忆回写</text>
+<text x="923" y="142" font-size="18" fill="#272622" font-weight="500" text-anchor="middle">词嵌入直接进入第 1 层</text>
+<text x="923" y="175" font-size="16" fill="#635f58" font-weight="400" text-anchor="middle">不叠加历史向量</text>
+</g>
+<path d="M774 274 C796.1 268 812.7 281 833.6 273 C855.7 267 872.3 280 893.2 274 C915.3 266 931.9 281 952.8 275 C974.9 268 991.5 280 1012.4 273 C1034.5 267 1051.1 281 1072.0 274" fill="none" stroke="#cfc8bd" stroke-width="1.65"/>
+<g data-path="repeat" data-on="1">
+<g transform="translate(782 315)">
+<path d="M-2-16C-23-14-24 12-5 16S21 8 16-6Q11-19-5-15" fill="none" stroke="#c15c3a" stroke-width="2"/>
+<text x="0" y="5" font-size="15" fill="#a24024" font-weight="600" text-anchor="middle">2</text>
+</g>
+<text x="812" y="322" font-size="21" fill="#a24024" font-weight="600" text-anchor="start">中间四层再算一遍</text>
+<g transform="translate(818 392)">
+<g transform="translate(0 11)">
+<path d="M-25-1Q-21-4-1-10Q0-11 4-10Q21-5 25-1Q27 1 23 3Q2 12 0 11Q-15 7-24 3Q-28 1-25-1Z" fill="#f8e1d5" stroke="#c15c3a" stroke-width="1.65"/>
+</g>
+<g transform="translate(0 4)">
+<path d="M-25-1Q-21-4-1-10Q0-11 4-10Q21-5 25-1Q27 1 23 3Q2 12 0 11Q-15 7-24 3Q-28 1-25-1Z" fill="#f8e1d5" stroke="#c15c3a" stroke-width="1.65"/>
+</g>
+<g transform="translate(0 -3)">
+<path d="M-25-1Q-21-4-1-10Q0-11 4-10Q21-5 25-1Q27 1 23 3Q2 12 0 11Q-15 7-24 3Q-28 1-25-1Z" fill="#f8e1d5" stroke="#c15c3a" stroke-width="1.65"/>
+</g>
+<g transform="translate(0 -10)">
+<path d="M-25-1Q-21-4-1-10Q0-11 4-10Q21-5 25-1Q27 1 23 3Q2 12 0 11Q-15 7-24 3Q-28 1-25-1Z" fill="#ffefe7" stroke="#c15c3a" stroke-width="1.65"/>
+</g>
+</g>
+<g transform="translate(1016 365)">
+<path d="M-21-10Q-25-7-22 11C-22 20 22 19 22 11Q21 3 22-11" fill="#f8e1d5" stroke="#c15c3a" stroke-width="1.8"/>
+<path d="M-22-3C-22 6 22 7 22-3M-22 4C-22 14 22 13 22 4" fill="none" stroke="#c15c3a" stroke-width="1.5"/>
+<path d="M-22-10C-22-20 22-20 22-10C22-1-22-1-22-10Z" fill="#ffffff" stroke="#c15c3a" stroke-width="1.8"/>
+</g>
+<g transform="translate(1016 430)">
+<path d="M-21-10Q-25-7-22 11C-22 20 22 19 22 11Q21 3 22-11" fill="#f8e1d5" stroke="#c15c3a" stroke-width="1.8"/>
+<path d="M-22-3C-22 6 22 7 22-3M-22 4C-22 14 22 13 22 4" fill="none" stroke="#c15c3a" stroke-width="1.5"/>
+<path d="M-22-10C-22-20 22-20 22-10C22-1-22-1-22-10Z" fill="#ffffff" stroke="#c15c3a" stroke-width="1.8"/>
+</g>
+<path d="M855 389C895 387 884 356 921 362" fill="none" stroke="#c15c3a" stroke-width="2.1" marker-end="url(#qiCNember)"/>
+<path d="M855 397C893 400 888 435 923 429" fill="none" stroke="#c15c3a" stroke-width="2.1" marker-end="url(#qiCNember)"/>
+<text x="819" y="450" font-size="15" fill="#272622" font-weight="500" text-anchor="middle">同一组权重</text>
+<text x="960" y="369" font-size="16" fill="#a24024" font-weight="500" text-anchor="middle">KV 1</text>
+<text x="960" y="434" font-size="16" fill="#a24024" font-weight="500" text-anchor="middle">KV 2</text>
+<text x="924" y="490" font-size="16" fill="#635f58" font-weight="400" text-anchor="middle">位置不变，第二遍另存 4 组 KV</text>
+<text x="924" y="515" font-size="16" fill="#635f58" font-weight="400" text-anchor="middle">每遍混合 50% 输入与 50% 输出</text>
+</g>
+<g data-path="repeat" data-on="0" style="display:none">
+<g transform="translate(782 315)">
+<path d="M-2-16C-23-14-24 12-5 16S21 8 16-6Q11-19-5-15" fill="none" stroke="#c15c3a" stroke-width="2"/>
+<text x="0" y="5" font-size="15" fill="#a24024" font-weight="600" text-anchor="middle">2</text>
+</g>
+<text x="812" y="322" font-size="20" fill="#635f58" font-weight="600" text-anchor="start">已关闭层循环</text>
+<text x="924" y="405" font-size="18" fill="#272622" font-weight="500" text-anchor="middle">第 15–18 层只运行一次</text>
+<text x="924" y="439" font-size="16" fill="#635f58" font-weight="400" text-anchor="middle">沿用原版的 28 组 KV 缓存</text>
+</g>
+<path d="M774 547 C796.1 541 812.7 554 833.6 546 C855.7 540 872.3 553 893.2 547 C915.3 539 931.9 554 952.8 548 C974.9 541 991.5 553 1012.4 546 C1034.5 540 1051.1 554 1072.0 547" fill="none" stroke="#cfc8bd" stroke-width="1.65"/>
+<text x="924" y="595" font-size="20" fill="#a24024" font-weight="600" text-anchor="middle">新增 362,242 个参数</text>
+<path d="M817 607Q894 595 1024 607Q1067 613 977 610" fill="none" stroke="#d97757" stroke-width="1.9"/>
+<text x="924" y="636" font-size="16" fill="#635f58" font-weight="400" text-anchor="middle">约 +0.061% · 循环复用原有层</text>
+<path d="M41 698 C360.92 693.9 692.72 700.1 1079 698 Q1114 697 1112 731 C1108.35 735.4 1114.55 756.52 1112 759 Q1113 794 1079 792 C692.72 788.35 405.15999999999997 796.1 41 792 Q7 793 8 759 C11.65 757.48 5.45 743.08 8 731 Q7 697 41 698Z" fill="#f3e9de" stroke="none" stroke-width="0"/>
+<g transform="translate(50 744)">
+<path d="M-17 2C-22-16-6-23 9-17C22-12 22 13 7 18Q-5 23-14 11" fill="none" stroke="#c15c3a" stroke-width="2.1" marker-end="url(#qiCNember)"/>
+<path d="M-3-11Q-5-5-2 0Q5 2 9 6" fill="none" stroke="#c15c3a" stroke-width="2.3"/>
+</g>
+<text x="89" y="738" font-size="19" fill="#272622" font-weight="600" text-anchor="start">独立的离线规划器</text>
+<text x="89" y="764" font-size="15" fill="#635f58" font-weight="400" text-anchor="start">在模型外运行</text>
+<text x="395" y="751" font-size="17" fill="#272622" font-weight="500" text-anchor="middle">挑选资料</text>
+<text x="600" y="751" font-size="17" fill="#272622" font-weight="500" text-anchor="middle">复核证据</text>
+<text x="808" y="751" font-size="17" fill="#272622" font-weight="500" text-anchor="middle">保留或改判</text>
+<text x="1012" y="751" font-size="17" fill="#272622" font-weight="500" text-anchor="middle">模拟表达</text>
+<path d="M473 748C493 746 490 727 495 737S488 757 523 741" fill="none" stroke="#c15c3a" stroke-width="1.9" marker-end="url(#qiCNember)"/>
+<path d="M678 748C698 746 695 727 700 737S693 757 728 741" fill="none" stroke="#c15c3a" stroke-width="1.9" marker-end="url(#qiCNember)"/>
+<path d="M884 748C904 746 901 727 906 737S899 757 934 741" fill="none" stroke="#c15c3a" stroke-width="1.9" marker-end="url(#qiCNember)"/>
+</svg>

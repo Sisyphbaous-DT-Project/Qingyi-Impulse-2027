@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qingyi-impulse"
+version = "0.1.0"
+description = "Qingyi-Impulse-2027 | Selective event memory, shared-depth inference and offline decision experiments"
+requires-python = ">=3.10"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{name = "Qingyi Open Source Project"}]
+dependencies = [
+    "torch>=2.7,<3",
+    "transformers==5.14.1",
+    "safetensors>=0.5,<1",
+    "tokenizers>=0.22,<0.23",
+    "jinja2>=3.1,<4",
+    "numpy>=1.26,<3",
+]
+
+[project.urls]
+Source = "https://github.com/Sisyphbaous-DT-Project/Qingyi-Impulse-2027"
+Checkpoint = "https://huggingface.co/shiershuihesaixiliya/Qingyi-Impulse-2027"
+QOSP = "https://github.com/Sisyphbaous-DT-Project/open-qingyi"
+
+[tool.setuptools]
+packages = ["qingyi_impulse"]
+
+[tool.ruff]
+line-length = 104
+target-version = "py310"

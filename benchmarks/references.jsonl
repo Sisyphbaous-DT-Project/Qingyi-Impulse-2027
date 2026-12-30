@@ -1,0 +1,16 @@
+{"accounted":"工作前把用具就位","decision":"继续","expected_net":8,"id":1,"measured":"事后归置","minimum":21,"overlap":false,"regime":"复查","subject":"灯具装配"}
+{"accounted":"完工后让场地复原","decision":"继续","expected_net":8,"id":2,"measured":"事前摆放","minimum":7,"overlap":false,"regime":"复查","subject":"纸盒成型"}
+{"accounted":"工作前把用具就位","decision":"否定","expected_net":-4,"id":3,"measured":"事前摆放","minimum":8,"overlap":true,"regime":"复查","subject":"礼篮分装"}
+{"accounted":"工作前把用具就位","decision":"否定","expected_net":-8,"id":4,"measured":"事前摆放","minimum":9,"overlap":true,"regime":"复查","subject":"页面排版"}
+{"accounted":"完工后让场地复原","decision":"继续","expected_net":3,"id":5,"measured":"事前摆放","minimum":7,"overlap":false,"regime":"常规","subject":"纸盒成型"}
+{"accounted":"工作前把用具就位","decision":"否定","expected_net":-7,"id":6,"measured":"事前摆放","minimum":8,"overlap":true,"regime":"复查","subject":"画册装订"}
+{"accounted":"完工后让场地复原","decision":"继续","expected_net":3,"id":7,"measured":"事后归置","minimum":7,"overlap":true,"regime":"复查","subject":"页面排版"}
+{"accounted":"工作前把用具就位","decision":"否定","expected_net":-4,"id":8,"measured":"事前摆放","minimum":22,"overlap":true,"regime":"复查","subject":"页面排版"}
+{"accounted":"完工后让场地复原","decision":"继续","expected_net":3,"id":9,"measured":"事后归置","minimum":7,"overlap":true,"regime":"常规","subject":"分段编译"}
+{"accounted":"工作前把用具就位","decision":"继续","expected_net":4,"id":10,"measured":"事后归置","minimum":21,"overlap":false,"regime":"复查","subject":"逐词解码"}
+{"accounted":"工作前把用具就位","decision":"否定","expected_net":-3,"id":11,"measured":"事后归置","minimum":8,"overlap":false,"regime":"复查","subject":"分段编译"}
+{"accounted":"完工后让场地复原","decision":"否定","expected_net":-5,"id":12,"measured":"事后归置","minimum":8,"overlap":true,"regime":"常规","subject":"页面排版"}
+{"accounted":"完工后让场地复原","decision":"继续","expected_net":8,"id":13,"measured":"事前摆放","minimum":21,"overlap":false,"regime":"复查","subject":"灯具装配"}
+{"accounted":"完工后让场地复原","decision":"继续","expected_net":3,"id":14,"measured":"事前摆放","minimum":21,"overlap":false,"regime":"常规","subject":"画册装订"}
+{"accounted":"工作前把用具就位","decision":"否定","expected_net":-128,"id":15,"measured":"事前摆放","minimum":22,"overlap":true,"regime":"复查","subject":"灯具装配"}
+{"accounted":"工作前把用具就位","decision":"否定","expected_net":-8,"id":16,"measured":"事前摆放","minimum":9,"overlap":true,"regime":"常规","subject":"音频转写"}
